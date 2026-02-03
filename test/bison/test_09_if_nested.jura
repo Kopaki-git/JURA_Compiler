@@ -1,0 +1,16 @@
+// Test if-else imbriqués
+class Main {
+public static void main(String args[]) {
+    int x = 5;
+    if (x > 10) {
+        x = 10;
+    } else {
+        if (x < 0) {
+            x = 0;
+        } else {
+            x = 5;
+        }
+    }
+    return;
+}
+}

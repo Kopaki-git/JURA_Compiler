@@ -1,0 +1,15 @@
+// Test constructeur sans paramètres
+class Box {
+    int value;
+    
+    Box() {
+        value = 0;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    Box b = new Box();
+    return;
+}
+}

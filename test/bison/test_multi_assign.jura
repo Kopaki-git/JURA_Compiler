@@ -1,0 +1,17 @@
+class Person {
+    String name;
+    int age;
+    boolean active;
+
+    Person() {
+        name = "unknown";
+        age = 0;
+        active = true;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

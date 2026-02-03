@@ -1,0 +1,10 @@
+// Test opérateur unaire moins
+class Main {
+public static void main(String args[]) {
+    int x = 5;
+    int neg = -x;
+    int double_neg = --x;
+    int expr = -(x + 3);
+    return;
+}
+}

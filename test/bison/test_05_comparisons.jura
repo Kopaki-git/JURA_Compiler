@@ -1,0 +1,14 @@
+// Test comparaisons
+class Main {
+public static void main(String args[]) {
+    int a = 10;
+    int b = 5;
+    boolean eq = a == b;
+    boolean neq = a != b;
+    boolean lt = a < b;
+    boolean le = a <= b;
+    boolean gt = a > b;
+    boolean ge = a >= b;
+    return;
+}
+}

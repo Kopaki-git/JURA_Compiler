@@ -1,0 +1,21 @@
+// Test plusieurs classes avant Main
+class A {
+    int x;
+}
+
+class B {
+    int y;
+}
+
+class C extends B {
+    int z;
+}
+
+class Main {
+public static void main(String args[]) {
+    A a = new A();
+    B b = new B();
+    C c = new C();
+    return;
+}
+}

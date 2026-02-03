@@ -1,0 +1,15 @@
+// Test blocs imbriqués
+class Main {
+public static void main(String args[]) {
+    int x = 5;
+    {
+        int y = 10;
+        {
+            int z = 15;
+            x = x + y + z;
+        }
+        y = y + x;
+    }
+    return;
+}
+}

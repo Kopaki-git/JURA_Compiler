@@ -1,0 +1,18 @@
+// Test return avec expression
+class Calculator {
+    int add(int a, int b) {
+        return a + b;
+    }
+    
+    boolean isPositive(int x) {
+        return x > 0;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    Calculator c = new Calculator();
+    int sum = c.add(5, 3);
+    return;
+}
+}

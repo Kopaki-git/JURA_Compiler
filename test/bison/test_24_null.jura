@@ -1,0 +1,11 @@
+// Test null
+class Main {
+public static void main(String args[]) {
+    Person p = null;
+    boolean isNull = p == null;
+    if (p != null) {
+        p = null;
+    }
+    return;
+}
+}

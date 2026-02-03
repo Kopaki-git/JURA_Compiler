@@ -1,0 +1,22 @@
+// Test accès aux champs avec this
+class Counter {
+    int count;
+    
+    Counter() {
+        this.count = 0;
+    }
+    
+    void increment() {
+        this.count = this.count + 1;
+    }
+    
+    int getValue() {
+        return this.count;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

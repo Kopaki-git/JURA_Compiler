@@ -1,0 +1,13 @@
+class Person {
+    boolean active;
+    
+    void setActive(boolean v) {
+        this.active = v;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

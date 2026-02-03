@@ -1,0 +1,12 @@
+// Test opérateurs logiques
+class Main {
+public static void main(String args[]) {
+    boolean a = true;
+    boolean b = false;
+    boolean and_result = a && b;
+    boolean or_result = a || b;
+    boolean not_result = !a;
+    boolean complex = (a && b) || (!a && !b);
+    return;
+}
+}

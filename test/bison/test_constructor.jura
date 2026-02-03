@@ -1,0 +1,12 @@
+class Person {
+    Person() {
+        int x;
+        x = 5;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

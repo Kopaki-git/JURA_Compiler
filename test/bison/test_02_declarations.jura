@@ -1,0 +1,10 @@
+// Test déclarations de variables de tous types
+class Main {
+public static void main(String args[]) {
+    int x;
+    boolean flag;
+    String text;
+    Person p;
+    return;
+}
+}

@@ -1,0 +1,23 @@
+// Test héritage
+class Animal {
+    String name;
+    
+    Animal(String n) {
+        name = n;
+    }
+}
+
+class Dog extends Animal {
+    int age;
+    
+    Dog(String n, int a) {
+        name = n;
+        age = a;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

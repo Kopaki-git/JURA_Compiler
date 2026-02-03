@@ -1,0 +1,6 @@
+// Test minimal : juste la classe Main vide
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

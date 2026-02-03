@@ -1,0 +1,6 @@
+class Test {
+    x;
+    void method() {
+        return;
+    }
+}

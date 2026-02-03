@@ -1,0 +1,10 @@
+// Test déclarations avec initialisation
+class Main {
+public static void main(String args[]) {
+    int x = 5;
+    boolean flag = true;
+    String text = "hello";
+    Person p = new Person("a", 12);
+    return;
+}
+}

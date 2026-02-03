@@ -1,0 +1,12 @@
+class Person {
+    String name;
+    Person() {
+        name = "unknown";
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

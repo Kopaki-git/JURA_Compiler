@@ -1,0 +1,16 @@
+// Test méthodes void
+class Printer {
+    void print(String msg) {
+        return;
+    }
+    
+    void println() {
+        return;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    return;
+}
+}

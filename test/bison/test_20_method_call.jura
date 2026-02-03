@@ -1,0 +1,14 @@
+// Test appels de méthode
+class Math {
+    int square(int x) {
+        return x * x;
+    }
+}
+
+class Main {
+public static void main(String args[]) {
+    Math m = new Math();
+    int result = m.square(5);
+    return;
+}
+}
